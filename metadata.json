@@ -1,0 +1,6 @@
+{
+  "name": "Resume Builder",
+  "description": "An interactive ATS-friendly Resume Builder with real-time document preview, categorized skills tagging, modular experience sections, styling controls, and pixel-perfect selectable vector PDF printing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

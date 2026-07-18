@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* Print Overrides */
+@media print {
+  /* Hide interactive web UI components */
+  body {
+    background-color: white !important;
+    color: black !important;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+  
+  /* Make the print-target container take full width and height with standard margins */
+  .print-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    background: white !important;
+    color: black !important;
+    font-size: 12px !important;
+  }
+  
+  /* Prevent background colors from disappearing */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Page margins */
+  @page {
+    size: letter;
+    margin: 0.5in;
+  }
+}
+
+/* Custom scrollbar for beautiful dashboard lists */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.5);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A68A64;
+}
+
+/* Global Natural Tones Theme Defaults */
+body {
+  background-color: #FAF9F6;
+  color: #4A443F;
+}
+
+/* Form Editor Styling Overrides */
+#form-editor-panel {
+  border-color: #E5E2D9 !important;
+  background-color: #ffffff !important;
+}
+
+/* Override labels to look elegant and uppercase */
+#form-editor-panel label {
+  color: #8E867E !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  margin-bottom: 0.375rem !important;
+}
+
+/* Beautiful Inputs & Textareas matching Natural Tones specification */
+#form-editor-panel input,
+#form-editor-panel textarea,
+#form-editor-panel select {
+  background-color: #FAF9F6 !important;
+  border: 1.5px solid #E5E2D9 !important;
+  color: #4A443F !important;
+  font-family: inherit !important;
+  border-radius: 6px !important;
+  padding: 0.5rem 0.75rem !important;
+  transition: all 0.20s ease-in-out !important;
+}
+
+#form-editor-panel input:focus,
+#form-editor-panel textarea:focus,
+#form-editor-panel select:focus {
+  outline: none !important;
+  border-color: #5D6D53 !important;
+  background-color: #ffffff !important;
+  box-shadow: 0 0 0 3px rgba(93, 109, 83, 0.12) !important;
+}
+
+/* Accordions Overrides inside Form Editor */
+#form-editor-panel .border-gray-100 {
+  border-color: #E5E2D9 !important;
+}
+
+/* Accordion Active/Inactive Headers */
+#form-editor-panel button[onClick] {
+  transition: all 0.2s ease !important;
+}
+
+/* Action items/lists (e.g., dynamic roles) */
+.bg-gray-50\/30 {
+  background-color: #FAF9F6 !important;
+}
+.border-gray-150 {
+  border-color: #E5E2D9 !important;
+}
+
+/* Custom badges */
+.bg-blue-50 {
+  background-color: #FAF9F6 !important;
+  color: #5D6D53 !important;
+  border-color: #E5E2D9 !important;
+}
+
+.text-blue-700 {
+  color: #5D6D53 !important;
+}
+
+.text-blue-800 {
+  color: #5D6D53 !important;
+}
+
+.bg-blue-100 {
+  background-color: rgba(93, 109, 83, 0.12) !important;
+  color: #5D6D53 !important;
+}
+
+.bg-blue-600 {
+  background-color: #5D6D53 !important;
+}
+
+.hover\:bg-blue-100:hover {
+  background-color: rgba(93, 109, 83, 0.2) !important;
+}
+
+.hover\:bg-blue-50:hover {
+  background-color: #F7F5F2 !important;
+}
+
+.border-blue-200 {
+  border-color: #E5E2D9 !important;
+}
+
+.bg-blue-50\/30 {
+  background-color: #F7F5F2 !important;
+}
+
